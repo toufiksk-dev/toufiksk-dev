@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>Hi there, I'm Toufik Sk 👋</h1>
-  <h3>Full Stack & Mobile Developer | Aspiring Backend & Cloud Engineer</h3>
-  <p>Building scalable web & cross-platform mobile applications, resilient serverless APIs, and automated cloud-native infrastructure.</p>
+  <h1>Toufik Sk</h1>
+  <h3>Full Stack & Mobile Engineer | Backend & Cloud Infrastructure</h3>
+  <p>Architecting scalable web platforms, cross-platform mobile applications, and resilient AWS cloud systems.</p>
 
   <p>
     <a href="https://www.linkedin.com/in/toufik-sk/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -16,36 +16,19 @@
 
 ---
 
-### 👨‍💻 About Me
+### Professional Summary
 
-I am a **Software Engineer** and final-year **B.Tech CSE (8th Semester)** student with hands-on industry experience shipping production web platforms, mobile applications, and cloud infrastructure from scratch. Currently working as a **Full Stack Developer**, I own end-to-end engineering across frontend interfaces, backend microservices, mobile apps published on the Google Play Store, and AWS cloud deployments.
+Software Engineer and final-year **B.Tech Computer Science & Engineering (8th Semester)** candidate with proven industry experience building and deploying production web platforms, mobile applications, and cloud infrastructure from the ground up. Progressing from a Software Development Intern to a full-time **Full Stack Developer** via a Pre-Placement Offer (PPO), I take end-to-end ownership of system architecture, API development, Google Play Store releases, and AWS cloud operations.
 
-- ⚙️ **Backend & Cloud Focus:** Transitioning deeper into **Backend & Cloud Engineering**, architecting serverless systems, containerized workloads, and Infrastructure-as-Code with **AWS**, **Docker**, and **Terraform**.
-- 📱 **Web & Mobile Delivery:** Built and deployed multiple production web platforms and cross-platform **React Native** mobile applications live on the **Google Play Store**.
-- 🧠 **Continuous Growth:** Actively sharpening **Data Structures & Algorithms (DSA)** for strong problem-solving and exploring **AI integrations** to build smarter, more reliable software systems.
-
----
-
-### 💼 Experience & Education
-
-#### **Experience**
-- **Full Stack Developer** | *IntelliJ Technologies* `Aug 2025 – Present`
-  - Architected, developed, and deployed multiple full-stack web applications and cross-platform **React Native** mobile apps (published on the Google Play Store) from scratch.
-  - Managed end-to-end cloud infrastructure, CI/CD deployments, database scaling, and serverless backend workflows across **AWS (Lambda, DynamoDB, S3, EC2, ECS, Cognito)**.
-- **Full Stack Developer (Pre-Placement Offer / Trainee)** | *IntelliJ Technologies* `May 2025 – Jul 2025`
-  - Transitioned from internship via PPO; owned core backend APIs, third-party payment/notification integrations, and production cloud deployments.
-- **Software Development Intern** | *IntelliJ Technologies* `Feb 2025 – Apr 2025`
-  - Built responsive frontend interfaces and RESTful backend services using **React, Next.js, Node.js, and MongoDB**.
-
-#### **Education**
-- **Bachelor of Technology (B.Tech) in Computer Science & Engineering** — *Final Year (8th Semester)* `2024 – Present`
-- **Diploma in Computer Science & Technology** — *Completed* `2024`
+- **Backend & Cloud Engineering:** Focused on distributed backend architectures, serverless computing, containerized deployments, and Infrastructure-as-Code using **AWS**, **Docker**, and **Terraform**.
+- **Full-Stack & Mobile Delivery:** Engineered and launched multiple commercial web platforms and **React Native** mobile applications currently live on the **Google Play Store**.
+- **Core Engineering & AI:** Actively strengthening **Data Structures & Algorithms (DSA)** for high-efficiency system design while integrating **AI workflows** to enhance application reliability and automation.
 
 ---
 
-### 🛠️ Tech Stack
+### Core Technical Skills
 
-#### **Frontend & Mobile Development**
+#### **Frontend & Mobile**
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -78,7 +61,7 @@ I am a **Software Engineer** and final-year **B.Tech CSE (8th Semester)** studen
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Activity & Metrics
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=toufiksk-dev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Toufik's GitHub Stats" />
@@ -90,5 +73,5 @@ I am a **Software Engineer** and final-year **B.Tech CSE (8th Semester)** studen
 ---
 
 <div align="center">
-  <i>"Clean code, resilient cloud architecture, and scalable backend systems."</i>
+  <i>"Clean architecture, reliable backend systems, and measurable production impact."</i>
 </div>
