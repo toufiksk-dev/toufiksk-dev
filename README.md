@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Toufik Sk</h1>
-  <h3>Full Stack & Mobile Engineer | Backend & Cloud Infrastructure</h3>
+  <h3>Full Stack Developer | Backend & Cloud Infrastructure</h3>
   <p>Architecting scalable web platforms, cross-platform mobile applications, and resilient AWS cloud systems.</p>
 
   <p>
@@ -18,10 +18,10 @@
 
 ### Professional Summary
 
-Software Engineer and final-year **B.Tech Computer Science & Engineering (8th Semester)** candidate with proven industry experience building and deploying production web platforms, mobile applications, and cloud infrastructure from the ground up. Progressing from a Software Development Intern to a full-time **Full Stack Developer** via a Pre-Placement Offer (PPO), I take end-to-end ownership of system architecture, API development, Google Play Store releases, and AWS cloud operations.
+Full Stack Developer and final-year **B.Tech Computer Science & Engineering (8th Semester)** candidate with proven industry experience building and deploying production web platforms, mobile applications, and cloud infrastructure from the ground up. Progressing from a Software Development Intern to a full-time **Full Stack Developer** via a Pre-Placement Offer (PPO), I take end-to-end ownership of system architecture, API development, Google Play Store releases, and AWS cloud operations.
 
 - **Backend & Cloud Engineering:** Focused on distributed backend architectures, serverless computing, containerized deployments, and Infrastructure-as-Code using **AWS**, **Docker**, and **Terraform**.
-- **Full-Stack & Mobile Delivery:** Engineered and launched multiple commercial web platforms and **React Native** mobile applications currently live on the **Google Play Store**.
+- **Full-Stack Delivery:** Engineered and launched multiple commercial web platforms and **React Native** mobile applications currently live on the **Google Play Store**.
 - **Core Engineering & AI:** Actively strengthening **Data Structures & Algorithms (DSA)** for high-efficiency system design while integrating **AI workflows** to enhance application reliability and automation.
 
 ---
