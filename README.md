@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Toufik Sk 👋</h1>
-  <h3>Full Stack Developer | Cloud & Serverless Engineer</h3>
-  <p>Building scalable web & mobile applications, resilient serverless APIs, and modern cloud-native products.</p>
+  <h3>Full Stack & Mobile Developer | Aspiring Backend & Cloud Engineer</h3>
+  <p>Building scalable web & cross-platform mobile applications, resilient serverless APIs, and automated cloud-native infrastructure.</p>
 
   <p>
     <a href="https://www.linkedin.com/in/toufik-sk/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -18,21 +18,39 @@
 
 ### 👨‍💻 About Me
 
-I am a **Full Stack Developer** passionate about designing clean, responsive user interfaces and architecting scalable backend systems. I specialize in end-to-end product development—from crafting modern frontends with **React** and **Next.js** to engineering high-performance APIs and cloud infrastructure using **Node.js**, **AWS**, and **Firebase**.
+I am a **Software Engineer** and final-year **B.Tech CSE (8th Semester)** student with hands-on industry experience shipping production web platforms, mobile applications, and cloud infrastructure from scratch. Currently working as a **Full Stack Developer**, I own end-to-end engineering across frontend interfaces, backend microservices, mobile apps published on the Google Play Store, and AWS cloud deployments.
 
-- 💻 **Frontend Engineering:** Building accessible, high-converting web apps with React, Next.js, Redux, Tailwind CSS, Material UI, and shadcn/ui.
-- ⚙️ **Backend & Serverless:** Designing RESTful services and event-driven architectures with Node.js, Express.js, AWS Lambda, DynamoDB, and MongoDB.
-- ☁️ **Cloud & Auth:** Deploying and securing production applications using AWS (EC2, S3, Cognito) and Firebase.
+- ⚙️ **Backend & Cloud Focus:** Transitioning deeper into **Backend & Cloud Engineering**, architecting serverless systems, containerized workloads, and Infrastructure-as-Code with **AWS**, **Docker**, and **Terraform**.
+- 📱 **Web & Mobile Delivery:** Built and deployed multiple production web platforms and cross-platform **React Native** mobile applications live on the **Google Play Store**.
+- 🧠 **Continuous Growth:** Actively sharpening **Data Structures & Algorithms (DSA)** for strong problem-solving and exploring **AI integrations** to build smarter, more reliable software systems.
+
+---
+
+### 💼 Experience & Education
+
+#### **Experience**
+- **Full Stack Developer** | *IntelliJ Technologies* `Aug 2025 – Present`
+  - Architected, developed, and deployed multiple full-stack web applications and cross-platform **React Native** mobile apps (published on the Google Play Store) from scratch.
+  - Managed end-to-end cloud infrastructure, CI/CD deployments, database scaling, and serverless backend workflows across **AWS (Lambda, DynamoDB, S3, EC2, ECS, Cognito)**.
+- **Full Stack Developer (Pre-Placement Offer / Trainee)** | *IntelliJ Technologies* `May 2025 – Jul 2025`
+  - Transitioned from internship via PPO; owned core backend APIs, third-party payment/notification integrations, and production cloud deployments.
+- **Software Development Intern** | *IntelliJ Technologies* `Feb 2025 – Apr 2025`
+  - Built responsive frontend interfaces and RESTful backend services using **React, Next.js, Node.js, and MongoDB**.
+
+#### **Education**
+- **Bachelor of Technology (B.Tech) in Computer Science & Engineering** — *Final Year (8th Semester)* `2024 – Present`
+- **Diploma in Computer Science & Technology** — *Completed* `2024`
 
 ---
 
 ### 🛠️ Tech Stack
 
-#### **Frontend & UI Frameworks**
+#### **Frontend & Mobile Development**
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -47,23 +65,16 @@ I am a **Full Stack Developer** passionate about designing clean, responsive use
 ![DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
 
-#### **Cloud & Infrastructure (AWS)**
+#### **Cloud, Containers & Infrastructure as Code**
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 ![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 ![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![Amazon ECS](https://img.shields.io/badge/Amazon_ECS-FF9900?style=for-the-badge&logo=amazonecs&logoColor=white)
+![Amazon ECR](https://img.shields.io/badge/Amazon_ECR-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Amazon Cognito](https://img.shields.io/badge/Amazon_Cognito-DD344C?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
----
-
-### 🚀 Featured Full-Stack Projects
-
-| Project | Description & Key Features | Tech Stack |
-| :--- | :--- | :--- |
-| **DoorstepFix Platform** | End-to-end on-demand doorstep mobile repair booking platform with role-based authentication, real-time order tracking, and automated customer notifications. | `Next.js` `Tailwind CSS` `AWS Lambda` `DynamoDB` `Cognito` |
-| **Mobile Display E-Commerce** | High-performance e-commerce web platform and catalog management system with multi-gateway checkout integrations and automated fulfillment workflows. | `React` `Next.js` `Node.js` `DynamoDB` `S3` |
-| **Multi-Tenant Payment & Notification Engine** | Serverless SaaS payment gateway integration and event-driven WhatsApp/Email notification pipeline for instant order status updates. | `Node.js` `Express.js` `AWS Lambda` `DynamoDB` |
-| **Serverless Dynamic SEO Generator** | Automated S3-to-Lambda-to-DynamoDB data processing pipeline generating and indexing 67,000+ dynamic landing pages on demand. | `AWS S3` `AWS Lambda` `DynamoDB` `Node.js` |
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
 
 ---
 
@@ -79,5 +90,5 @@ I am a **Full Stack Developer** passionate about designing clean, responsive use
 ---
 
 <div align="center">
-  <i>"Clean code, scalable architecture, and seamless user experiences."</i>
+  <i>"Clean code, resilient cloud architecture, and scalable backend systems."</i>
 </div>
